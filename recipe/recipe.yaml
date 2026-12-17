@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: aws-c-common
-  version: "1.0.7"
+  version: "1.0.8"
 
 package:
   name: ${{ name|lower }}
@@ -10,12 +10,12 @@ package:
 
 source:
   url: https://github.com/awslabs/${{ name }}/archive/v${{ version }}.tar.gz
-  sha256: ba77547aba0da9b4ed3d652cccab79cfd40fa7a6fa031f63f02e927b55567269
+  sha256: b7942da05040ff10d14eabda68af03dfa75f20b483a88a58a06a8c0267fbcecb
   patches:
     - 0001-Explicitly-remove-Werror.patch
 
 build:
-  number: 1
+  number: 0
 
 requirements:
   build:
